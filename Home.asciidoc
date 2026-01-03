@@ -29,3 +29,15 @@ Welcome to the azure-labs wiki!
 
 📘 AZ-400 – DevOps Solutions
 🔗 https://lnkd.in/g52DNbhd
+
+AZ-104: Microsoft Azure Administrator Labs 
+
+🔗 AZ-900: Azure Fundamentals Labs 
+
+🔗 AZ-500: Security Technologies Labs 
+
+🔗 DP-203: Data Engineer Labs
+
+🔗 AZ-400: Designing and Implementing Microsoft DevOps Solutions
+
+🔗 AI-102: AI Engineer

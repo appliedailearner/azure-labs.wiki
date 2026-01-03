@@ -1,0 +1,31 @@
+Welcome to the azure-labs wiki!
+
+📘 AZ-104 – Microsoft Azure Administrator
+🔗 https://lnkd.in/gNhrvxYU
+
+📘 AZ-500 – Azure Security Technologies
+🔗 https://lnkd.in/gtkisVEH
+
+📘 AZ-700 – Designing & Implementing Azure Networking Solutions
+🔗 https://lnkd.in/g_4cg4SF
+
+📘 AZ-305 – Designing Azure Infrastructure Solutions
+🔗 https://lnkd.in/g3fGZSWr
+
+📘 AZ-140 – Azure Virtual Desktop
+🔗 https://lnkd.in/guyYeBu2
+
+📘 AZ-800 – Windows Server Hybrid Core Infrastructure
+🔗 https://lnkd.in/gbuVGcpm
+
+📘 AZ-801 – Windows Server Hybrid Advanced Services
+🔗 https://lnkd.in/gdriz7z3
+
+📘 SC-300 – Identity & Access Administrator
+🔗 https://lnkd.in/gPJDYF3t
+
+📘 SC-200 – Microsoft Security Operations Analyst (FREE Official Labs)
+🔗 https://lnkd.in/gmve78hc
+
+📘 AZ-400 – DevOps Solutions
+🔗 https://lnkd.in/g52DNbhd

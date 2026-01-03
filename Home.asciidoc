@@ -35,4 +35,5 @@ https://github.com/MicrosoftLearning/AZ500-AzureSecurityTechnologies
 https://github.com/MicrosoftLearning/AZ-1013-Manage-AI-Ready-Infrastructure
 https://github.com/MicrosoftLearning/AZ-1012-Govern-AI-Ready-Infrastructure
 https://github.com/MicrosoftLearning/mslearn-copilotstudio
+
 https://github.com/MicrosoftLearning

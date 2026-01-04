@@ -37,3 +37,5 @@ https://github.com/MicrosoftLearning/AZ-1012-Govern-AI-Ready-Infrastructure
 https://github.com/MicrosoftLearning/mslearn-copilotstudio
 
 https://github.com/MicrosoftLearning
+
+https://github.com/MicrosoftLearning/AZ-801-Configuring-Windows-Server-Hybrid-Advanced-Services
